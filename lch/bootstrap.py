@@ -31,6 +31,6 @@ def add_to_startup(script_name, script_path):
 
 if __name__ == "__main__":
     # Change this to point to the actual filename of your remote agent script
-    TARGET_SCRIPT = "client_script.py" 
+    TARGET_SCRIPT = "lch.py" 
     
     add_to_startup("MyRemoteAdminAgent", TARGET_SCRIPT)
