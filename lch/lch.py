@@ -32,7 +32,7 @@ class CustomRequestHandler(http.server.SimpleHTTPRequestHandler):
         self.wfile.write(b"Code executed successfully!")
 
 socketserver.TCPServer.allow_reuse_address = True
-with socketserver.TCPServer(("", PORT), CustomRequestHandler) as httpd:
+with socketserver.TCPServer(("127.0.0.1", PORT), CustomRequestHandler) as httpd:
     
     # 2. Create an SSL Context
     context = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
